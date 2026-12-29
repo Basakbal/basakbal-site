@@ -3,9 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Başak Bal</title>
-<meta http-equiv="refresh" content="0; url=gizlilik.html">
-<link rel="canonical" href="https://basakbal.com/gizlilik">
+<title>Başak Bal · Mesai oyunları</title>
+<link rel="icon" href="img/simge.webp">
+<link rel="canonical" href="https://basakbal.com/">
+<meta name="claude:search" content="Bağımsız bir oyun geliştiricisinin kişisel portfolyo sitesi. Plaza ve ofis hayatı temalı mobil oyunları krem panolu, ahşap çerçeveli kartlarla tanıtır, hakkında ve iletişim bölümleri ile mağazalar için gizlilik sayfasına bağlantı içerir. Gökyüzü ve şehir silüeti zemin, beyaz konturlu yuvarlak başlıklar ve neşeli 3D karakterlerle Hay Day tarzı mobil oyun mağaza görsellerini andırır.">
+<meta name="description" content="Başak Bal'ın plaza hayatından ilham alan Mesai mobil oyunları.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body><p><a href="gizlilik.html">Gizlilik politikası</a></p></body>
+<body>
+<nav class="top" aria-label="Ana menü"><div class="wrap">
+  <a class="brand" href="#top"><img src="img/simge.webp" alt="">Başak Bal</a>
+  <a href="#oyunlar">Oyunlar</a>
+  <a href="#hakkimda">Hakkımda</a>
+  <a href="#iletisim">İletişim</a>
+  <a href="gizlilik.html">Gizlilik</a>
+</div></nav>
+
+<header class="hero band" id="top">
+  <div class="txt">
+    <span class="who">Başak Bal · bağımsız oyun geliştiricisi</span>
+    <h1 class="st"><span>Plaza hayatından</span><span class="g">oyunlar</span></h1>
+    <p class="lead pano">Sabah servisini, çay saatini, asansördeki selamlaşmayı telefonda oynanan küçük dünyalara dönüştürüyorum.</p>
+    <div class="btns">
+      <a class="btn main" href="#oyunlar">Oyunları gör</a>
+      <a class="btn alt" href="#iletisim">İletişim</a>
+    </div>
+  </div>
+  <figure><img src="img/ekip.webp" alt="Mesai oyunlarının ofis ekibi: çay tepsili çaycı, telefonla konuşan patron, gözlüklü genç kadın ve iş arkadaşları"></figure>
+</header>
+
+<main>
+<section class="band games-band" id="oyunlar"><div class="wrap">
+  <div class="head">
+    <h2 class="st">Oyunlar</h2>
+    <p>Hepsi aynı plazada geçiyor. Her oyun ofis hayatının başka bir yanını anlatıyor.</p>
+  </div>
+
+  <div id="oyun-listesi">
+    <noscript><p class="pano">Oyunlar: <a href="oyun.html?o=plaza-gunleri">Mesai: Plaza Günleri</a>, <a href="oyun.html?o=plazayi-kurtar">Mesai: Plazayı Kurtar</a>, <a href="oyun.html?o=is-bul">Mesai: İş Bul</a>, <a href="oyun.html?o=terfi">Mesai: Terfi</a></p></noscript>
+  </div>
+</div></section>
+
+<section class="band uni"><div class="wrap">
+  <img src="img/kedi-masa.webp" alt="Ofisin turuncu kedisi masada, dizüstü bilgisayar ve çay bardağıyla">
+  <div class="pano">
+    <h2>Hepsi aynı plazada</h2>
+    <p>Aynı ekip, aynı çay ocağı, aynı kedi. Bir oyunda tanıştığın karakterle ötekinde yeniden karşılaşırsın.</p>
+  </div>
+</div></section>
+
+<section class="band about-band" id="hakkimda"><div class="wrap two">
+  <div class="pano">
+    <h3>Merhaba, ben Başak</h3>
+    <p>Bilgisayar mühendisiyim. Oyunlarımı <strong>bireysel geliştirici</strong> olarak tasarlıyor, geliştiriyor ve basakbal.com çatısı altında yayınlıyorum.</p>
+    <p>İlham kaynağım plazada geçen günler: yemek kartı sırası, toplantı arası kaçamakları, servis kaçırma telaşı. Amacım bunları dünyanın her yerinden oynanabilen, sıcak ve eğlenceli oyunlara dönüştürmek.</p>
+  </div>
+  <div class="pano" id="iletisim">
+    <h3>İletişim ve destek</h3>
+    <p>Oyunlarla ilgili soru, hata bildirimi ya da verilerinin silinmesi için yazabilirsin.</p>
+    <a class="mail" id="mail" href="mailto:hi@basakbal.com">hi@basakbal.com</a>
+    <button class="btn alt copy" id="kopyala" type="button">Adresi kopyala</button>
+    <dl class="meta"><dt>Konum</dt><dd>İstanbul, Türkiye</dd></dl>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <span>© 2026 Başak Bal</span>
+  <nav aria-label="Alt menü"><a href="#oyunlar">Oyunlar</a><a href="gizlilik.html">Gizlilik politikası</a><a href="gizlilik.html#en">Privacy policy</a><a href="#iletisim">Destek</a></nav>
+</div></footer>
+
+<script>
+{
+  const b=document.getElementById('kopyala');
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(document.getElementById('mail').textContent.trim());b.textContent='Kopyalandı'}
+    catch(e){b.textContent='Kopyalanamadı'}
+    setTimeout(()=>{b.textContent='Adresi kopyala'},2000);
+  });
+}
+</script>
+<script src="js/oyunlar.js"></script>
+<script src="js/site.js"></script>
+</body>
 </html>

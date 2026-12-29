@@ -61,7 +61,7 @@ nav.top a:not(.brand):hover,nav.top a.cur{color:var(--gold)}
 .feat .body{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:start}
 .feat .body>*{grid-column:1}
 .feat .stores{grid-column:2;grid-row:1/span 4;flex-direction:column;align-items:stretch;margin:0;padding:0}
-.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
 .game{position:relative;display:flex;flex-direction:column;overflow:hidden;padding:0;transition:transform .15s}
 .game:hover,.feat:hover{transform:translateY(-3px)}
 .feat{position:relative;transition:transform .15s}
@@ -194,3 +194,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 .feat,.games,.uni .wrap,.two{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* gerçek mağaza linki ve çerçeveli sanatta logo */
+a.store{text-decoration:none;background:#1E120A;transition:transform .15s}
+a.store:hover{transform:translateY(-2px)}
+.ghero .art.framed img.logo{border:0;box-shadow:none;border-radius:0;max-height:none;width:min(80%,420px);margin:0 auto -8%}
+.feat .body .chip{justify-self:start}
